@@ -1,0 +1,15 @@
+# Ambiente Virtual
+.venv/
+venv/
+env/
+
+# Python lixo
+__pycache__/
+*.py[cod]
+
+# Arquivos Sensíveis (Segurança!)
+.mapbox_token
+
+# Dados pesados (opcional, se forem muito grandes)
+# df_states.csv
+# df_brasil.csv

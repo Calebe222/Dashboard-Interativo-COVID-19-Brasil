@@ -1,0 +1,71 @@
+/* Custom App CSS --------------------------------- */
+@import url('https://fonts.googleapis.com/css?family=Open+Sans&display=swap');
+
+html { font-size: 62.5%; }
+
+body {
+  font-size: 1.5em;
+  line-height: 1.6;
+  font-weight: 400;
+  font-family: "Open Sans", sans-serif;
+  background-color: #1E1E1E; 
+  color: #d8d8d8;
+  margin: 0;
+  padding: 0;
+}
+
+/* Tipografia */
+h1, h2, h3, h4, h5, h6 { font-family: "Open Sans"; font-weight: 300; color: #EAEAEA; margin-bottom: 0.75rem; }
+p { font-family: "Open Sans"; font-weight: 400; font-size: 14px; color: #EAEAEA; }
+
+/* Grid System Simples */
+.container { width: 100%; max-width: 960px; margin: 0 auto; box-sizing: border-box; }
+.column, .columns { width: 100%; float: left; box-sizing: border-box; }
+@media (min-width: 550px) {
+  .four.columns { width: 30.66%; }
+  .eight.columns { width: 65.33%; }
+}
+
+/* Gráficos e Containers */
+.div-for-charts { display: flex; flex-direction: column; height: 100vh; width: 100%; }
+.bg-grey { background-color: #31302F; }
+
+/* Dropdown styling */
+.Select-control, .Select-menu-outer, .Select-multi-value-wrapper {
+  background-color: #1E1E1E !important;
+  color: white !important;
+}
+
+/* ============================================================ */
+/* FIX DO DATE PICKER (O QUE VOCÊ PRECISA)                      */
+/* ============================================================ */
+
+/* Força o texto dentro do input a ficar PRETO e NEGRITO */
+#date-picker .DateInput_input, 
+.DateInput_input, 
+.DateInput_input_1 {
+  color: #000000 !important;      /* Preto absoluto */
+  background-color: #ffffff !important; /* Fundo branco */
+  font-weight: 700 !important;    /* Negrito forte */
+  font-size: 15px !important;
+  text-align: center !important;
+}
+
+/* Garante que o fundo do componente seja branco para o texto preto aparecer */
+.SingleDatePickerInput__withBorder, 
+.SingleDatePickerInput,
+#date-picker {
+  background: #ffffff !important;
+  border-radius: 4px;
+}
+
+/* Mantém o calendário (quando aberto) em modo escuro */
+.SingleDatePicker_picker {
+  filter: invert(100%);
+}
+/* ============================================================ */
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #1e1e1e; }
+::-webkit-scrollbar-thumb { background: #31302F; border-radius: 10px; }
